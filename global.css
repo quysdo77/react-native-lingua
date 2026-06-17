@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* ─── Typography ─────────────────────────────────────────── */
+  /* Block: text  Modifier: --h1 … --caption */
+
+  .text--h1 {
+    @apply text-h1 font-poppins-bold text-foreground;
+  }
+
+  .text--h2 {
+    @apply text-h2 font-poppins-semibold text-foreground;
+  }
+
+  .text--h3 {
+    @apply text-h3 font-poppins-semibold text-foreground;
+  }
+
+  .text--h4 {
+    @apply text-h4 font-poppins-medium text-foreground;
+  }
+
+  .text--body-lg {
+    @apply text-body-lg font-poppins text-foreground;
+  }
+
+  .text--body-md {
+    @apply text-body-md font-poppins text-foreground;
+  }
+
+  .text--body-sm {
+    @apply text-body-sm font-poppins text-muted;
+  }
+
+  .text--caption {
+    @apply text-caption font-poppins text-muted;
+  }
+
+  /* Modifier: --muted overrides text color to secondary */
+  .text--muted {
+    @apply text-muted;
+  }
+
+  /* Modifier: --primary overrides text color to brand purple */
+  .text--primary {
+    @apply text-primary;
+  }
+
+  /* Modifier: --white overrides text color */
+  .text--white {
+    @apply text-white;
+  }
+
+  /* ─── Buttons ────────────────────────────────────────────── */
+  /* Block: btn  Modifiers: --primary, --secondary, --outline, --success, --danger, --ghost */
+
+  .btn {
+    @apply flex-row items-center justify-center rounded-2xl py-4 px-6;
+  }
+
+  .btn--primary {
+    @apply bg-primary;
+  }
+
+  .btn--secondary {
+    @apply bg-secondary;
+  }
+
+  .btn--accent {
+    @apply bg-accent;
+  }
+
+  .btn--outline {
+    @apply border-2 border-primary bg-transparent;
+  }
+
+  .btn--outline-secondary {
+    @apply border-2 border-border bg-transparent;
+  }
+
+  .btn--success {
+    @apply bg-success;
+  }
+
+  .btn--danger {
+    @apply bg-error;
+  }
+
+  .btn--ghost {
+    @apply bg-transparent;
+  }
+
+  /* Element: btn__label */
+  .btn__label {
+    @apply text-h4 font-poppins-semibold text-white;
+  }
+
+  .btn__label--outline {
+    @apply text-primary;
+  }
+
+  .btn__label--ghost {
+    @apply text-foreground;
+  }
+
+  /* ─── Cards ──────────────────────────────────────────────── */
+  /* Block: card  Modifiers: --elevated, --surface, --bordered */
+
+  .card {
+    @apply bg-white rounded-2xl p-4;
+  }
+
+  .card--surface {
+    @apply bg-surface rounded-2xl p-4;
+  }
+
+  .card--bordered {
+    @apply bg-white rounded-2xl p-4 border border-border;
+  }
+
+  /* Elements */
+  .card__header {
+    @apply mb-3;
+  }
+
+  .card__body {
+    @apply flex-1;
+  }
+
+  .card__footer {
+    @apply mt-3;
+  }
+
+  /* ─── Badges ─────────────────────────────────────────────── */
+  /* Block: badge  Modifiers: --success, --warning, --error, --info, --streak */
+
+  .badge {
+    @apply rounded-full px-3 py-1 items-center justify-center;
+  }
+
+  .badge--success {
+    @apply bg-success;
+  }
+
+  .badge--warning {
+    @apply bg-warning;
+  }
+
+  .badge--error {
+    @apply bg-error;
+  }
+
+  .badge--info {
+    @apply bg-info;
+  }
+
+  .badge--streak {
+    @apply bg-streak;
+  }
+
+  .badge__label {
+    @apply text-caption font-poppins-semibold text-white;
+  }
+
+  /* ─── Input ──────────────────────────────────────────────── */
+  /* Block: input */
+
+  .input {
+    @apply bg-surface border border-border rounded-xl px-4 py-3 text-body-md font-poppins text-foreground;
+  }
+
+  .input--focused {
+    @apply border-primary;
+  }
+
+  .input--error {
+    @apply border-error;
+  }
+
+  /* ─── Screen ─────────────────────────────────────────────── */
+  /* Block: screen — full-screen page wrapper */
+
+  .screen {
+    @apply flex-1 bg-background;
+  }
+
+  .screen__content {
+    @apply flex-1 px-5 py-6;
+  }
+}

@@ -1,0 +1,28 @@
+import { Stack } from "expo-router";
+import { useFonts } from "expo-font";
+import * as SplashScreen from "expo-splash-screen";
+import { useEffect } from "react";
+import "../global.css";
+
+SplashScreen.preventAutoHideAsync();
+
+export default function RootLayout() {
+  const [fontsLoaded, fontError] = useFonts({
+    "Poppins-Regular": require("../assets/assets/fonts/Poppins-Regular.ttf"),
+    "Poppins-Medium": require("../assets/assets/fonts/Poppins-Medium.ttf"),
+    "Poppins-SemiBold": require("../assets/assets/fonts/Poppins-SemiBold.ttf"),
+    "Poppins-Bold": require("../assets/assets/fonts/Poppins-Bold.ttf"),
+  });
+
+  useEffect(() => {
+    if (fontsLoaded || fontError) {
+      SplashScreen.hideAsync();
+    }
+  }, [fontsLoaded, fontError]);
+
+  if (!fontsLoaded && !fontError) {
+    return null;
+  }
+
+  return <Stack screenOptions={{ headerShown: false }} />;
+}
